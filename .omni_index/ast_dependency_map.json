@@ -1,0 +1,1181 @@
+[
+  {
+    "file": "preBuild.bash",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "models.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "Makefile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "variables.env",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "setup.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE_3rdparty",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "SECURITY.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "ruff.toml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docker-compose.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "postBuild.bash",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/test.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/main.py",
+    "dependencies": [
+      "tempfile",
+      "shared.job",
+      "List",
+      "asyncio",
+      "typing",
+      "OpenTelemetryInstrumentation",
+      "uvicorn",
+      "shared.pdf_types",
+      "JobStatusManager",
+      "shared.otel",
+      "StatusCode",
+      "logging",
+      "httpx",
+      "ServiceType",
+      "os",
+      "shared.api_types",
+      "PDFConversionResult",
+      "FastAPI",
+      "opentelemetry.trace.status",
+      "fastapi",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/test_api.py",
+    "dependencies": [
+      "requests",
+      "pathlib",
+      "urllib.parse",
+      "urlparse",
+      "sys",
+      "Path",
+      "StatusResponse",
+      "Optional",
+      "os",
+      "shared.api_types",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/dry_run.py",
+    "dependencies": [
+      "DocumentConverter",
+      "docling.document_converter"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/Dockerfile.worker",
+    "dependencies": [
+      "deepsearch_glm.utils.load_pretrained_models",
+      "load_pretrained_nlp_models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/test_pdf_api.py",
+    "dependencies": [
+      "requests",
+      "pathlib",
+      "sys",
+      "Path",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/Dockerfile.api",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/tasks.py",
+    "dependencies": [
+      "docling.datamodel.base_models",
+      "typing",
+      "celery",
+      "docling.document_converter",
+      "logging",
+      "DocumentConverter",
+      "List",
+      "os",
+      "Celery",
+      "ConversionStatus"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/main.py",
+    "dependencies": [
+      "AsyncResult",
+      "JSONResponse",
+      "typing",
+      "celery.result",
+      "uvicorn",
+      "FastAPI",
+      "Dict",
+      "fastapi",
+      "logging",
+      "tasks",
+      "fastapi.responses",
+      "convert_pdf_task",
+      "os",
+      "uuid",
+      "of"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/test_api.py",
+    "dependencies": [
+      "os",
+      "requests",
+      "sys"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/requirements.worker.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/PDFService/PDFModelService/requirements.api.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/test_llmmanager.py",
+    "dependencies": [
+      "OpenTelemetryInstrumentation",
+      "shared.llmmanager",
+      "LLMManager",
+      "FastAPI",
+      "fastapi",
+      "logging",
+      "shared.otel",
+      "os",
+      "asyncio"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/monologue_flow.py",
+    "dependencies": [
+      "shared.job",
+      "List",
+      "Conversation",
+      "typing",
+      "asyncio",
+      "PDFMetadata",
+      "PromptTracker",
+      "FinancialSummaryPrompts",
+      "shared.llmmanager",
+      "LLMManager",
+      "shared.pdf_types",
+      "JobStatusManager",
+      "shared.podcast_types",
+      "JobStatus",
+      "logging",
+      "AIMessage",
+      "monologue_prompts",
+      "shared.api_types",
+      "shared.prompt_tracker",
+      "langchain_core.messages",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/podcast_prompts.py",
+    "dependencies": [
+      "jinja2",
+      "typing",
+      "Dict"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/monologue_prompts.py",
+    "dependencies": [
+      "jinja2",
+      "typing",
+      "Dict"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/main.py",
+    "dependencies": [
+      "StorageManager",
+      "shared.job",
+      "Conversation",
+      "PromptTracker",
+      "OpenTelemetryInstrumentation",
+      "shared.llmmanager",
+      "LLMManager",
+      "uvicorn",
+      "JobStatusManager",
+      "TranscriptionRequest",
+      "shared.otel",
+      "StatusCode",
+      "shared.podcast_types",
+      "podcast_flow",
+      "monologue_flow",
+      "shared.storage",
+      "logging",
+      "os",
+      "shared.api_types",
+      "shared.prompt_tracker",
+      "FastAPI",
+      "opentelemetry.trace.status",
+      "fastapi",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/test_api.py",
+    "dependencies": [
+      "requests",
+      "shared.pdf_types",
+      "TranscriptionRequest",
+      "os",
+      "shared.api_types",
+      "ujson",
+      "PDFMetadata",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/AgentService/podcast_flow.py",
+    "dependencies": [
+      "shared.job",
+      "List",
+      "Conversation",
+      "typing",
+      "asyncio",
+      "PDFMetadata",
+      "PromptTracker",
+      "shared.llmmanager",
+      "LLMManager",
+      "shared.pdf_types",
+      "JobStatusManager",
+      "shared.podcast_types",
+      "JobStatus",
+      "logging",
+      "AIMessage",
+      "shared.api_types",
+      "shared.prompt_tracker",
+      "langchain_core.messages",
+      "PodcastPrompts",
+      "podcast_prompts",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/TTSService/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/TTSService/sample.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/TTSService/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/TTSService/main.py",
+    "dependencies": [
+      "BaseModel",
+      "pydantic",
+      "shared.job",
+      "functools",
+      "fastapi.responses",
+      "List",
+      "asyncio",
+      "typing",
+      "ThreadPoolExecutor",
+      "concurrent.futures",
+      "OpenTelemetryInstrumentation",
+      "JobStatusManager",
+      "ElevenLabs",
+      "shared.otel",
+      "StatusCode",
+      "logging",
+      "httpx",
+      "ServiceType",
+      "os",
+      "shared.api_types",
+      "elevenlabs.client",
+      "FastAPI",
+      "opentelemetry.trace.status",
+      "fastapi",
+      "lru_cache",
+      "Response"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/TTSService/test_api.py",
+    "dependencies": [
+      "requests",
+      "datetime",
+      "fastapi",
+      "HTTPException",
+      "os",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/APIService/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "services/APIService/main.py",
+    "dependencies": [
+      "shared.connection",
+      "pydantic",
+      "StorageManager",
+      "shared.prompt_types",
+      "asyncio",
+      "typing",
+      "time",
+      "PromptTracker",
+      "CORSMiddleware",
+      "OpenTelemetryInstrumentation",
+      "Dict",
+      "ValidationError",
+      "shared.otel",
+      "StatusCode",
+      "shared.podcast_types",
+      "SavedPodcast",
+      "shared.storage",
+      "redis",
+      "logging",
+      "httpx",
+      "os",
+      "shared.api_types",
+      "uuid",
+      "requests",
+      "fastapi.middleware.cors",
+      "opentelemetry.trace.status",
+      "fastapi",
+      "ConnectionManager",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".project/configpacks",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".project/spec.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "samples/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/__main__.py",
+    "dependencies": [
+      "base64",
+      "requests",
+      "re",
+      "gradio",
+      "tempfile",
+      "sys",
+      "ast",
+      "frontend.utils",
+      "email_demo",
+      "os",
+      "uuid",
+      "json"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/output.log",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/demo_outputs/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/setup.py",
+    "dependencies": [
+      "setuptools",
+      "setup"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/prompt_types.py",
+    "dependencies": [
+      "BaseModel",
+      "typing",
+      "pydantic",
+      "List"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/otel.py",
+    "dependencies": [
+      "RedisInstrumentor",
+      "trace",
+      "opentelemetry.exporter.otlp.proto.grpc.trace_exporter",
+      "opentelemetry.instrumentation.redis",
+      "HTTPXClientInstrumentor",
+      "typing",
+      "dataclass",
+      "URLLib3Instrumentor",
+      "opentelemetry.sdk.trace.export",
+      "OTLPSpanExporter",
+      "FastAPIInstrumentor",
+      "opentelemetry.instrumentation.fastapi",
+      "opentelemetry.sdk.resources",
+      "RequestsInstrumentor",
+      "dataclasses",
+      "opentelemetry.instrumentation.urllib3",
+      "opentelemetry.instrumentation.requests",
+      "logging",
+      "Optional",
+      "opentelemetry.instrumentation.httpx",
+      "os",
+      "BatchSpanProcessor",
+      "opentelemetry",
+      "opentelemetry.sdk.trace",
+      "TracerProvider",
+      "Resource"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/job.py",
+    "dependencies": [
+      "OpenTelemetryInstrumentation",
+      "redis",
+      "threading",
+      "ServiceType",
+      "shared.otel",
+      "shared.api_types",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/connection.py",
+    "dependencies": [
+      "collections",
+      "redis",
+      "Dict",
+      "defaultdict",
+      "fastapi",
+      "logging",
+      "queue",
+      "threading",
+      "WebSocket",
+      "Thread",
+      "asyncio",
+      "typing",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/podcast_types.py",
+    "dependencies": [
+      "BaseModel",
+      "typing",
+      "pydantic",
+      "Optional"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/api_types.py",
+    "dependencies": [
+      "enum",
+      "BaseModel",
+      ".pdf_types",
+      "pydantic",
+      "Enum",
+      "Optional",
+      "typing",
+      "PDFMetadata"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/storage.py",
+    "dependencies": [
+      "minio",
+      "typing",
+      "base64",
+      "OpenTelemetryInstrumentation",
+      "shared.otel",
+      "StatusCode",
+      "Minio",
+      "TranscriptionParams",
+      "logging",
+      "Optional",
+      "os",
+      "shared.api_types",
+      "urllib3",
+      "minio.error",
+      "S3Error",
+      "io",
+      "opentelemetry.trace.status",
+      "Retry",
+      "urllib3.util",
+      "Timeout",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/llmmanager.py",
+    "dependencies": [
+      "pathlib",
+      "langchain_nvidia_ai_endpoints",
+      "OpenTelemetryInstrumentation",
+      "dataclass",
+      "shared.otel",
+      "langchain_core.messages",
+      "dataclasses",
+      "opentelemetry.trace.status",
+      "logging",
+      "Path",
+      "List",
+      "AIMessage",
+      "ChatNVIDIA",
+      "typing",
+      "ujson",
+      "StatusCode"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/prompt_tracker.py",
+    "dependencies": [
+      "ProcessingStep",
+      "Dict",
+      "StorageManager",
+      ".prompt_types",
+      ".storage",
+      "logging",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/shared/shared/pdf_types.py",
+    "dependencies": [
+      "enum",
+      "datetime",
+      "BaseModel",
+      "pydantic",
+      "Enum",
+      "Optional",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/utils/email_demo.py",
+    "dependencies": [
+      "websockets",
+      "email.message",
+      "List",
+      "asyncio",
+      "typing",
+      "email.mime.base",
+      "time",
+      "EmailMessage",
+      "urljoin",
+      "MIMEBase",
+      "urllib.parse",
+      "threading",
+      "datetime",
+      "encoders",
+      "email",
+      "Thread",
+      "os",
+      "requests",
+      "smtplib",
+      "argparse",
+      "json"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "frontend/utils/logger.py",
+    "dependencies": [
+      "sys"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".vscode/settings.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "launchable/PDFtoPodcast.ipynb",
+    "dependencies": [
+      "requests",
+      "pathlib",
+      "json",
+      "IPython.display",
+      "Audio",
+      "Path",
+      "List",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "launchable/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/setup.py",
+    "dependencies": [
+      "setuptools",
+      "setup"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/prompt_types.py",
+    "dependencies": [
+      "BaseModel",
+      "typing",
+      "pydantic",
+      "List"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/otel.py",
+    "dependencies": [
+      "RedisInstrumentor",
+      "trace",
+      "opentelemetry.exporter.otlp.proto.grpc.trace_exporter",
+      "opentelemetry.instrumentation.redis",
+      "HTTPXClientInstrumentor",
+      "typing",
+      "dataclass",
+      "URLLib3Instrumentor",
+      "opentelemetry.sdk.trace.export",
+      "OTLPSpanExporter",
+      "FastAPIInstrumentor",
+      "opentelemetry.instrumentation.fastapi",
+      "opentelemetry.sdk.resources",
+      "RequestsInstrumentor",
+      "dataclasses",
+      "opentelemetry.instrumentation.urllib3",
+      "opentelemetry.instrumentation.requests",
+      "logging",
+      "Optional",
+      "opentelemetry.instrumentation.httpx",
+      "os",
+      "BatchSpanProcessor",
+      "opentelemetry",
+      "opentelemetry.sdk.trace",
+      "TracerProvider",
+      "Resource"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/job.py",
+    "dependencies": [
+      "OpenTelemetryInstrumentation",
+      "redis",
+      "threading",
+      "ServiceType",
+      "shared.otel",
+      "shared.api_types",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/connection.py",
+    "dependencies": [
+      "collections",
+      "redis",
+      "Dict",
+      "defaultdict",
+      "fastapi",
+      "logging",
+      "queue",
+      "threading",
+      "WebSocket",
+      "Thread",
+      "asyncio",
+      "typing",
+      "ujson",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/podcast_types.py",
+    "dependencies": [
+      "BaseModel",
+      "typing",
+      "pydantic",
+      "Optional"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/api_types.py",
+    "dependencies": [
+      "enum",
+      "BaseModel",
+      ".pdf_types",
+      "pydantic",
+      "Enum",
+      "Optional",
+      "typing",
+      "PDFMetadata"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/storage.py",
+    "dependencies": [
+      "minio",
+      "typing",
+      "base64",
+      "OpenTelemetryInstrumentation",
+      "shared.otel",
+      "StatusCode",
+      "Minio",
+      "TranscriptionParams",
+      "logging",
+      "Optional",
+      "os",
+      "shared.api_types",
+      "urllib3",
+      "minio.error",
+      "S3Error",
+      "io",
+      "opentelemetry.trace.status",
+      "Retry",
+      "urllib3.util",
+      "Timeout",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/llmmanager.py",
+    "dependencies": [
+      "pathlib",
+      "langchain_nvidia_ai_endpoints",
+      "OpenTelemetryInstrumentation",
+      "dataclass",
+      "shared.otel",
+      "langchain_core.messages",
+      "dataclasses",
+      "opentelemetry.trace.status",
+      "logging",
+      "Path",
+      "List",
+      "AIMessage",
+      "ChatNVIDIA",
+      "typing",
+      "ujson",
+      "StatusCode"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/prompt_tracker.py",
+    "dependencies": [
+      "ProcessingStep",
+      "Dict",
+      "StorageManager",
+      ".prompt_types",
+      ".storage",
+      "logging",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "shared/shared/pdf_types.py",
+    "dependencies": [
+      "enum",
+      "datetime",
+      "BaseModel",
+      "pydantic",
+      "Enum",
+      "Optional",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/requirements-test.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/test_list.py",
+    "dependencies": [
+      "requests",
+      "ujson",
+      "datetime"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/test_db.py",
+    "dependencies": [
+      "datetime",
+      "dataclass",
+      "io",
+      "dataclasses",
+      "Dict",
+      "minio",
+      "Minio",
+      "os",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/test.py",
+    "dependencies": [
+      "websockets",
+      "langchain_nvidia_ai_endpoints",
+      "List",
+      "asyncio",
+      "typing",
+      "time",
+      "urljoin",
+      "urllib.parse",
+      "threading",
+      "ChatNVIDIA",
+      "datetime",
+      "Thread",
+      "os",
+      "uuid",
+      "requests",
+      "random",
+      "pathlib",
+      "argparse",
+      "Path",
+      "json"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/test_invalid_filetype.py",
+    "dependencies": [
+      "requests",
+      "datetime",
+      "Response",
+      "os",
+      "ujson"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/test_files.py",
+    "dependencies": [
+      "os",
+      "requests",
+      "ujson",
+      "datetime"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "workbench/PDFtoPodcast.ipynb",
+    "dependencies": [
+      "requests",
+      "pathlib",
+      "json",
+      "IPython.display",
+      "Audio",
+      "Path",
+      "List",
+      "os",
+      "typing",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "workbench/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "workbench/docker-compose.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "workbench/nim_cache/.gitkeep",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  }
+]
